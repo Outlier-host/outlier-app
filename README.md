@@ -20,7 +20,7 @@
 |---|---|
 | **Free** (Mac and Windows) | Nano and Lite, chat, saved chats, 8K of context |
 | **Pro on Mac** | Four bigger models, coding agent, web research, memory, projects, up to 128K of context |
-| **Pro on Windows** | Web search, projects and memory across chats. Nano and Lite are the only models on Windows, even with Pro, with 8K of context per chat |
+| **Pro on Windows** | Web search, projects, memory across chats, and more than 8K of context when the PC has the memory for it. Windows runs Nano and Lite; the bigger models need a Mac |
 
 Pro is paid once, with no subscription, and has a 30-day refund: email matt@outlier.host with your order number.
 
