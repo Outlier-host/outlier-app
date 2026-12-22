@@ -2,65 +2,67 @@
 
 # Outlier
 
-### Own your AI. Don't rent it.
+### AI without the data center.
 
-**A private, offline alternative to cloud AI: frontier-class models, a coding agent, deep research, vision and memory in one signed Mac app. One price, no subscription, no usage caps. Your chats and files stay on your Mac.**
+**Outlier runs open AI models on your own Mac or Windows PC. Free to chat, no account, and chat works offline once a model is downloaded.**
 
-[Download for Mac](https://outlier.host) · [Website](https://outlier.host) · [Discord](https://discord.gg/Hapennmdn9)
+[Download for Mac or Windows](https://outlier.host/download/?utm_source=github) · [Website](https://outlier.host/?utm_source=github) · [Discord](https://discord.gg/Hapennmdn9)
+
+**Outlier Pro: 50% off, only $19.50 until December 24, then 33% off, only $26.13 until January 31.** One payment, up to 3 computers. [Pricing](https://outlier.host/pricing/?utm_source=github)
 
 </div>
 
 ---
 
-## What it does
+## Free and Pro
 
-Outlier runs AI models entirely on your Mac, with no meter. Nano and Lite are free and need no account; Pro unlocks every model and feature, paid once: $16.99 in the Black Friday sale through December 2, then $39.
-
-- **Chat** with models sized to your hardware, from a 4B that flies on a MacBook Air to a 397B-parameter Mixture-of-Experts on a 64GB Mac
-- **Coding agent** (Pro): plan, edit, run the tests, fully offline
-- **Deep research** (Pro): multi-source research when you turn web search on
-- **Computer use, vision, voice, memory, MCP** (Pro): the full stack in one signed app
-
-## A model bigger than your memory
-
-Outlier's paged inference engine streams Mixture-of-Experts weights from SSD, running models several times larger than your RAM — a 397B-parameter model on a 64GB Mac. Free local runners need the whole model to fit in memory; Outlier doesn't. The largest tier is a capability tier (capability over speed) — daily work runs on the mid-size tiers at full speed.
-
-## Why offline
-
-- **Private**: your chats, files and prompts never leave your Mac. The app goes online only to check for updates, the price and a Pro licence key, and to search the web when you turn that on.
-- **Yours**: buy it once, run it for the lifetime of the product. Pro is paid once, on up to 3 Macs at a time. Black Friday sale: $16.99 once through December 2. Then $39.
-- **Unlimited**: no usage caps, no rate limits, no "come back at 7pm."
-- **Independent**: no data center required. Runs on the computer you already own.
-
-## Hardware
-
-| Your Mac | What runs |
+| | What you get |
 |---|---|
-| 8 GB | Nano (4B) |
-| 16 GB | + Lite (9B); Quick (26B MoE) loads but wants 24 GB |
-| 24–32 GB | + Quick in full · Core (27B) · Vision 3.8 (27B, reads images) |
-| 64 GB+ | + Plus (397B MoE; 128 GB recommended) |
+| **Free** (Mac and Windows) | Nano and Lite, chat, saved chats, 8K of context |
+| **Pro on Mac** | Four bigger models, coding agent, web research, memory, projects, up to 128K of context |
+| **Pro on Windows** | Web search, projects and memory across chats. Nano and Lite are the only models on Windows, even with Pro, with 8K of context per chat |
 
-Apple Silicon (M1 or newer), macOS 15 or later. Benchmarks the app itself quotes: Core MMLU 89.5% and HumanEval 95.1% (all 164 problems), Quick MMLU 81.0% (n=200). Method and raw data: [outlier.host/data](https://outlier.host/data/).
+Pro is paid once, with no subscription, and has a 30-day refund: email matt@outlier.host with your order number.
 
-## Status
+## Models
 
-Honest beta from a solo founder, shipping near-daily. The app is early; the mission is not. 30-day refund, no questions asked: email matt@outlier.host with your order number. Bugs → [Issues](https://github.com/Outlier-host/outlier-app/issues).
+| Model | Built on | Plan | Download | Least memory |
+|---|---|---|---|---|
+| Nano | Qwen3.5-4B | Free | 2.37 GB | 6 GB (any M1 Mac) |
+| Lite | Qwen3.5-9B | Free | 5.04 GB | 12 GB |
+| Quick | Gemma 4 26B | Pro, Mac | 15.61 GB | 16 GB, better with 24 |
+| Core | Qwen3.6-27B | Pro, Mac | 15.13 GB | 24 GB |
+| Vision 3.8 | Qwen3.8-27B | Pro, Mac | 15.5 GB | 24 GB |
+| Plus | Qwen3.5-397B | Pro, Mac | 209 GB | 64 GB, better with 128 |
 
-## FAQ
+The models were made by their makers (Qwen and Google). Memory figures are worked out from file sizes, not tested on every Mac.
 
-**Why pay when free local runners exist?** They're great tools for people who want to manage models and configs. Outlier is the finished product — one signed download, the right model auto-fit to your Mac, the whole stack working out of the box, and an engine that runs models bigger than your RAM, which free runners can't load.
+On a 64 GB Mac, Plus reads most of the model from the SSD as it answers. It is slow there: 2.0 tokens a second and 79 seconds to the first token, measured on version 1.11.593 on 24 June 2026 ([method](https://outlier.host/data/?utm_source=github)).
 
-**Is it as smart as Claude?** On the hardest frontier tasks, no — and we don't claim it. For most daily work it answers privately, offline, with no meter running. The pitch isn't "smarter" — it's "the subscription you stop needing."
+## Measured
 
-**What's open source here?** This repo is the product showcase. The app ships as a signed DMG from [outlier.host](https://outlier.host); the app and its inference engine are proprietary (provisional patents filed). The model weights are on Hugging Face at [Outlier-Ai](https://huggingface.co/Outlier-Ai).
+Core, on version 1.11.804, 24 August 2026: MMLU 179 of 200 (89.5%, margin 4 to 7 points) and HumanEval 156 of 164 (95.1%; an old public test, probably in the training data). Raw data and method: [outlier.host/data](https://outlier.host/data/?utm_source=github).
+
+## When it goes online
+
+To download a model, check for updates and check a Pro licence, and for web search when you turn that on. A cloud model is used only if you add your own API key. Details: [privacy](https://outlier.host/privacy.html?utm_source=github).
+
+## Requirements
+
+- **Mac:** M1 or newer, macOS 15 or later. No Intel Macs. Signed and notarized.
+- **Windows:** 10 22H2 or 11, 64-bit x86 with AVX2. Signed by Kerr & Company LLC.
+- No Linux or phone app.
+
+## Questions
+
+**Is it as good as Claude or another cloud AI?** Not on the hardest work, and we don't claim it. It is for work you want to run on your own computer with no meter.
+
+**Is it open source?** No. The app and its engine are private (provisional patents filed). The model files are on Hugging Face: [Outlier-Ai](https://huggingface.co/Outlier-Ai). This repository is for information and [Issues](https://github.com/Outlier-host/outlier-app/issues).
 
 ---
 
 <div align="center">
 
 **Built solo in Grand Rapids, Michigan · Kerr & Company LLC**
-
-*Your own AI. Finally.*
 
 </div>
