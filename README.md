@@ -8,7 +8,7 @@
 
 [Download for Mac or Windows](https://outlier.host/download/?utm_source=github) · [Website](https://outlier.host/?utm_source=github) · [Discord](https://discord.gg/Hapennmdn9)
 
-**Outlier Pro: 27% off, only $28.47 until January 31.** One payment, up to 3 computers. [Pricing](https://outlier.host/pricing/?utm_source=github)
+**Outlier Pro: Only $16.99 until January 31. Then $39.** One payment, up to 3 computers. [Pricing](https://outlier.host/pricing/?utm_source=github)
 
 </div>
 
